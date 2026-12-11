@@ -1,0 +1,6263 @@
+[
+  {
+    "id": "s0001",
+    "nombre": "Béchamel",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Ligadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "leche",
+      "manteca",
+      "harina",
+      "nuez moscada"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0002",
+    "nombre": "Mornay",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Ligadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "bechamel",
+      "queso gruyère",
+      "queso parmesano",
+      "manteca"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0003",
+    "nombre": "Soubise",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Ligadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "cebolla",
+      "bechamel",
+      "manteca",
+      "crema"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0004",
+    "nombre": "Nantua",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Ligadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "velouté",
+      "crustáceos",
+      "manteca",
+      "crema"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0005",
+    "nombre": "Velouté",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Ligadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "fondo claro",
+      "manteca",
+      "harina"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0006",
+    "nombre": "Suprême",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Ligadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "velouté de ave",
+      "crema",
+      "manteca",
+      "limón"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0007",
+    "nombre": "Allemande",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Ligadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "velouté",
+      "yema",
+      "crema",
+      "limón"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0008",
+    "nombre": "Espagnole",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Ligadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "fondo oscuro",
+      "mirepoix",
+      "tomate",
+      "roux oscuro"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0009",
+    "nombre": "Demi-glace",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Reducciones y fondos",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "fondo oscuro",
+      "salsa española"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0010",
+    "nombre": "Jus de veau",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Reducciones y fondos",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "fondo de ternera",
+      "carne de ternera",
+      "verduras aromáticas"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0011",
+    "nombre": "Bordelaise",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Reducciones y fondos",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "vino tinto",
+      "chalota",
+      "fondo oscuro",
+      "tuétano"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0012",
+    "nombre": "Chasseur",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Reducciones y fondos",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "champiñones",
+      "chalota",
+      "vino blanco",
+      "tomate",
+      "fondo oscuro"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0013",
+    "nombre": "Sauce au poivre",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Reducciones y fondos",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "pimienta",
+      "crema",
+      "coñac",
+      "fondo de carne"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0014",
+    "nombre": "Poivrade",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Reducciones y fondos",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "pimienta",
+      "vinagre",
+      "vino tinto",
+      "fondo oscuro"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0015",
+    "nombre": "Grand veneur",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Reducciones y fondos",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "fondo de caza",
+      "vino tinto",
+      "crema",
+      "gelatina de grosella"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0016",
+    "nombre": "Périgueux",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Reducciones y fondos",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "trufa",
+      "fondo oscuro",
+      "vino madeira"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0017",
+    "nombre": "Sauce Madère",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Reducciones y fondos",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "vino madeira",
+      "fondo oscuro",
+      "manteca"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0018",
+    "nombre": "Sauce Robert",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Reducciones y fondos",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "cebolla",
+      "mostaza",
+      "vino blanco",
+      "fondo oscuro"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0019",
+    "nombre": "Charcutière",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Reducciones y fondos",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "cebolla",
+      "mostaza",
+      "pepinillos",
+      "vino blanco",
+      "fondo oscuro"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0020",
+    "nombre": "Lyonnaise",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Reducciones y fondos",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "cebolla",
+      "vino blanco",
+      "vinagre",
+      "fondo oscuro"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0021",
+    "nombre": "Provençale",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "tomate",
+      "ajo",
+      "aceite de oliva",
+      "hierbas provenzales"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0022",
+    "nombre": "Sauce tomate française",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "tomate",
+      "fondo",
+      "ajo",
+      "cebolla"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0023",
+    "nombre": "Hollandaise",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Emulsionadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "yema",
+      "manteca clarificada",
+      "limón"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0024",
+    "nombre": "Béarnaise",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Emulsionadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "yema",
+      "manteca clarificada",
+      "chalota",
+      "estragón",
+      "vinagre"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0025",
+    "nombre": "Choron",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Emulsionadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "bearnesa",
+      "tomate"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0026",
+    "nombre": "Mousseline",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Emulsionadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "holandesa",
+      "crema batida"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0027",
+    "nombre": "Maltaise",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Emulsionadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "holandesa",
+      "naranja sanguina"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0028",
+    "nombre": "Beurre blanc",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Emulsionadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "manteca",
+      "chalota",
+      "vino blanco",
+      "vinagre"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0029",
+    "nombre": "Beurre rouge",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Emulsionadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "manteca",
+      "chalota",
+      "vino tinto"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0030",
+    "nombre": "Beurre noisette",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Mantecas y aceites",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "manteca"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0031",
+    "nombre": "Beurre meunière",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Mantecas y aceites",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "manteca",
+      "limón",
+      "perejil"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0032",
+    "nombre": "Mayonnaise",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Emulsionadas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "yema",
+      "aceite",
+      "vinagre",
+      "mostaza"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0033",
+    "nombre": "Aïoli provençal",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Emulsionadas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "ajo",
+      "aceite de oliva",
+      "sal"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0034",
+    "nombre": "Rémoulade",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Emulsionadas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "mayonesa",
+      "mostaza",
+      "alcaparras",
+      "pepinillos",
+      "hierbas"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0035",
+    "nombre": "Sauce tartare",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Emulsionadas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "mayonesa",
+      "pepinillos",
+      "alcaparras",
+      "perejil"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0036",
+    "nombre": "Gribiche",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Emulsionadas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "huevo duro",
+      "mostaza",
+      "aceite",
+      "alcaparras",
+      "pepinillos"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0037",
+    "nombre": "Ravigote",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "vinagre",
+      "aceite",
+      "mostaza",
+      "alcaparras",
+      "hierbas"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0038",
+    "nombre": "Vinaigrette française",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "aceite",
+      "vinagre",
+      "mostaza",
+      "chalota"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0039",
+    "nombre": "Rouille",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "ajo",
+      "aceite de oliva",
+      "chile",
+      "pan"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0040",
+    "nombre": "Pistou",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "albahaca",
+      "ajo",
+      "aceite de oliva"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0041",
+    "nombre": "Tapenade",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "aceitunas",
+      "alcaparras",
+      "anchoas",
+      "aceite de oliva"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0042",
+    "nombre": "Anchoïade",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "anchoas",
+      "ajo",
+      "aceite de oliva"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0043",
+    "nombre": "Sauce au roquefort",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Lácteas y quesos",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "queso roquefort",
+      "crema"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0044",
+    "nombre": "Sauce aux champignons",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Lácteas y quesos",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "champiñones",
+      "chalota",
+      "manteca",
+      "crema"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0045",
+    "nombre": "Sauce aux morilles",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Lácteas y quesos",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "morillas",
+      "crema",
+      "chalota",
+      "vino blanco"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0046",
+    "nombre": "Sauce au vin blanc",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Reducciones y fondos",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "vino blanco",
+      "chalota",
+      "fondo de pescado",
+      "manteca"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0047",
+    "nombre": "Sauce vierge",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "tomate",
+      "aceite de oliva",
+      "albahaca",
+      "limón"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0048",
+    "nombre": "Normande",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Reducciones y fondos",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "velouté de pescado",
+      "champiñones",
+      "crema",
+      "yema"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0049",
+    "nombre": "Sugo al pomodoro",
+    "pais": "Italia",
+    "region": "Europa",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "tomate",
+      "ajo",
+      "aceite de oliva",
+      "albahaca"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0050",
+    "nombre": "Marinara italiana",
+    "pais": "Italia",
+    "region": "Europa",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "tomate",
+      "ajo",
+      "aceite de oliva",
+      "orégano"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0051",
+    "nombre": "Arrabbiata",
+    "pais": "Italia",
+    "region": "Europa",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "tomate",
+      "ajo",
+      "chile",
+      "aceite de oliva"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0052",
+    "nombre": "Puttanesca",
+    "pais": "Italia",
+    "region": "Europa",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "tomate",
+      "aceitunas",
+      "alcaparras",
+      "ajo",
+      "anchoas"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0053",
+    "nombre": "Amatriciana",
+    "pais": "Italia",
+    "region": "Europa",
+    "familia": "Ragús y salsas con tropezones",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "tomate",
+      "guanciale",
+      "queso pecorino",
+      "chile"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0054",
+    "nombre": "Carbonara",
+    "pais": "Italia",
+    "region": "Europa",
+    "familia": "Emulsionadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "yema",
+      "queso pecorino",
+      "guanciale",
+      "pimienta negra"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0055",
+    "nombre": "Cacio e pepe",
+    "pais": "Italia",
+    "region": "Europa",
+    "familia": "Emulsionadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "queso pecorino",
+      "pimienta negra",
+      "agua de cocción de pasta"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0056",
+    "nombre": "Aglio e olio",
+    "pais": "Italia",
+    "region": "Europa",
+    "familia": "Mantecas y aceites",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "ajo",
+      "aceite de oliva",
+      "chile",
+      "perejil"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0057",
+    "nombre": "Gricia",
+    "pais": "Italia",
+    "region": "Europa",
+    "familia": "Emulsionadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "guanciale",
+      "queso pecorino",
+      "pimienta negra",
+      "agua de cocción de pasta"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0058",
+    "nombre": "Alfredo tradicional",
+    "pais": "Italia",
+    "region": "Europa",
+    "familia": "Emulsionadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "manteca",
+      "queso parmesano",
+      "agua de cocción de pasta"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0059",
+    "nombre": "Salsa alla vodka",
+    "pais": "Italia",
+    "region": "Europa",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "tomate",
+      "crema",
+      "vodka",
+      "cebolla"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0060",
+    "nombre": "Ragù alla bolognese",
+    "pais": "Italia",
+    "region": "Europa",
+    "familia": "Ragús y salsas con tropezones",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "carne vacuna",
+      "cerdo",
+      "sofrito",
+      "leche",
+      "tomate",
+      "vino"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0061",
+    "nombre": "Ragù napoletano",
+    "pais": "Italia",
+    "region": "Europa",
+    "familia": "Ragús y salsas con tropezones",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "carne vacuna",
+      "cerdo",
+      "tomate",
+      "cebolla",
+      "vino tinto"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0062",
+    "nombre": "Genovese napolitana",
+    "pais": "Italia",
+    "region": "Europa",
+    "familia": "Ragús y salsas con tropezones",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "cebolla",
+      "carne vacuna",
+      "vino blanco",
+      "zanahoria"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0063",
+    "nombre": "Ragù di funghi",
+    "pais": "Italia",
+    "region": "Europa",
+    "familia": "Ragús y salsas con tropezones",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "hongos",
+      "cebolla",
+      "ajo",
+      "vino blanco",
+      "tomate"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0064",
+    "nombre": "Ragù di cinghiale",
+    "pais": "Italia",
+    "region": "Europa",
+    "familia": "Ragús y salsas con tropezones",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "jabalí",
+      "vino tinto",
+      "tomate",
+      "zanahoria",
+      "apio"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0065",
+    "nombre": "Pesto genovese",
+    "pais": "Italia",
+    "region": "Europa",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "albahaca",
+      "piñones",
+      "ajo",
+      "queso parmesano",
+      "queso pecorino",
+      "aceite de oliva"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0066",
+    "nombre": "Pesto alla trapanese",
+    "pais": "Italia",
+    "region": "Europa",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "tomate",
+      "almendras",
+      "albahaca",
+      "ajo",
+      "queso pecorino",
+      "aceite de oliva"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0067",
+    "nombre": "Pesto rosso",
+    "pais": "Italia",
+    "region": "Europa",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "tomate seco",
+      "almendras",
+      "ajo",
+      "aceite de oliva"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0068",
+    "nombre": "Pesto di pistacchio",
+    "pais": "Italia",
+    "region": "Europa",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "pistachos",
+      "aceite de oliva",
+      "queso parmesano"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0069",
+    "nombre": "Pesto di rucola",
+    "pais": "Italia",
+    "region": "Europa",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "rúcula",
+      "frutos secos",
+      "ajo",
+      "queso parmesano",
+      "aceite de oliva"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0070",
+    "nombre": "Salsa alle noci",
+    "pais": "Italia",
+    "region": "Europa",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "nueces",
+      "pan",
+      "leche",
+      "ajo",
+      "queso parmesano"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0071",
+    "nombre": "Salsa verde italiana",
+    "pais": "Italia",
+    "region": "Europa",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "perejil",
+      "alcaparras",
+      "anchoas",
+      "vinagre",
+      "aceite de oliva"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0072",
+    "nombre": "Bagnet ross",
+    "pais": "Italia",
+    "region": "Europa",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "tomate",
+      "pimiento",
+      "ajo",
+      "vinagre",
+      "chile"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0073",
+    "nombre": "Salsa tonnata",
+    "pais": "Italia",
+    "region": "Europa",
+    "familia": "Emulsionadas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "atún",
+      "mayonesa",
+      "anchoas",
+      "alcaparras"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0074",
+    "nombre": "Bagna càuda",
+    "pais": "Italia",
+    "region": "Europa",
+    "familia": "Mantecas y aceites",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "anchoas",
+      "ajo",
+      "aceite de oliva",
+      "manteca"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0075",
+    "nombre": "Pizzaiola",
+    "pais": "Italia",
+    "region": "Europa",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "tomate",
+      "ajo",
+      "orégano",
+      "aceite de oliva"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0076",
+    "nombre": "Burro e salvia",
+    "pais": "Italia",
+    "region": "Europa",
+    "familia": "Mantecas y aceites",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "manteca",
+      "salvia"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0077",
+    "nombre": "Salsa al limone",
+    "pais": "Italia",
+    "region": "Europa",
+    "familia": "Emulsionadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "limón",
+      "manteca",
+      "queso parmesano",
+      "agua de cocción de pasta"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0078",
+    "nombre": "Salsa al gorgonzola",
+    "pais": "Italia",
+    "region": "Europa",
+    "familia": "Lácteas y quesos",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "queso gorgonzola",
+      "crema"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0079",
+    "nombre": "Quattro formaggi",
+    "pais": "Italia",
+    "region": "Europa",
+    "familia": "Lácteas y quesos",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "quesos variados",
+      "leche o crema"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0080",
+    "nombre": "Panna e funghi",
+    "pais": "Italia",
+    "region": "Europa",
+    "familia": "Lácteas y quesos",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "champiñones",
+      "crema",
+      "ajo",
+      "manteca"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0081",
+    "nombre": "Sugo alle vongole",
+    "pais": "Italia",
+    "region": "Europa",
+    "familia": "Ragús y salsas con tropezones",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "almejas",
+      "ajo",
+      "vino blanco",
+      "aceite de oliva",
+      "perejil"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0082",
+    "nombre": "Nero di seppia",
+    "pais": "Italia",
+    "region": "Europa",
+    "familia": "Ragús y salsas con tropezones",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "tinta de calamar",
+      "calamar",
+      "ajo",
+      "vino blanco"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0083",
+    "nombre": "Sugo alla norma",
+    "pais": "Italia",
+    "region": "Europa",
+    "familia": "Ragús y salsas con tropezones",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "tomate",
+      "berenjena",
+      "ricota salada",
+      "albahaca"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0084",
+    "nombre": "Alioli",
+    "pais": "España",
+    "region": "Europa",
+    "familia": "Emulsionadas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "ajo",
+      "aceite de oliva",
+      "sal"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0085",
+    "nombre": "Romesco",
+    "pais": "España",
+    "region": "Europa",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "tomate",
+      "ñora",
+      "almendras",
+      "avellanas",
+      "ajo",
+      "aceite de oliva"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0086",
+    "nombre": "Salvitxada",
+    "pais": "España",
+    "region": "Europa",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "tomate",
+      "ñora",
+      "almendras",
+      "ajo",
+      "vinagre",
+      "aceite de oliva"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0087",
+    "nombre": "Xató",
+    "pais": "España",
+    "region": "Europa",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "ñora",
+      "almendras",
+      "avellanas",
+      "ajo",
+      "aceite de oliva",
+      "vinagre"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0088",
+    "nombre": "Salsa brava",
+    "pais": "España",
+    "region": "Europa",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "tomate opcional",
+      "pimentón",
+      "ajo",
+      "caldo",
+      "aceite de oliva"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0089",
+    "nombre": "Mojo verde",
+    "pais": "España",
+    "region": "Europa",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "cilantro o perejil",
+      "ajo",
+      "comino",
+      "aceite de oliva",
+      "vinagre"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0090",
+    "nombre": "Mojo rojo",
+    "pais": "España",
+    "region": "Europa",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "pimiento rojo",
+      "ajo",
+      "comino",
+      "pimentón",
+      "aceite de oliva",
+      "vinagre"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0091",
+    "nombre": "Mojo picón",
+    "pais": "España",
+    "region": "Europa",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "chile",
+      "ajo",
+      "comino",
+      "pimentón",
+      "aceite de oliva",
+      "vinagre"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0092",
+    "nombre": "Salsa vizcaína",
+    "pais": "España",
+    "region": "Europa",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "cebolla",
+      "carne de pimiento choricero",
+      "aceite de oliva"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0093",
+    "nombre": "Pil-pil",
+    "pais": "España",
+    "region": "Europa",
+    "familia": "Emulsionadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "aceite de oliva",
+      "ajo",
+      "gelatina del bacalao"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0094",
+    "nombre": "Salsa verde vasca",
+    "pais": "España",
+    "region": "Europa",
+    "familia": "Reducciones y fondos",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "perejil",
+      "ajo",
+      "vino blanco",
+      "caldo de pescado",
+      "aceite de oliva"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0095",
+    "nombre": "Salsa de piquillos",
+    "pais": "España",
+    "region": "Europa",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "pimientos del piquillo",
+      "cebolla",
+      "aceite de oliva",
+      "crema opcional"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0096",
+    "nombre": "Pepitoria",
+    "pais": "España",
+    "region": "Europa",
+    "familia": "Ligadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "almendras",
+      "yema",
+      "azafrán",
+      "caldo de ave",
+      "cebolla"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0097",
+    "nombre": "Almogrote",
+    "pais": "España",
+    "region": "Europa",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "queso curado",
+      "tomate",
+      "ajo",
+      "pimiento",
+      "aceite de oliva"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0098",
+    "nombre": "Molho piri-piri",
+    "pais": "Portugal",
+    "region": "Europa",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "chile",
+      "ajo",
+      "limón",
+      "aceite",
+      "vinagre"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0099",
+    "nombre": "Molho de francesinha",
+    "pais": "Portugal",
+    "region": "Europa",
+    "familia": "Reducciones y fondos",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "tomate",
+      "cerveza",
+      "caldo de carne",
+      "chile",
+      "vino"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0100",
+    "nombre": "Bulhão pato",
+    "pais": "Portugal",
+    "region": "Europa",
+    "familia": "Reducciones y fondos",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "ajo",
+      "cilantro",
+      "vino blanco",
+      "aceite de oliva",
+      "limón"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0101",
+    "nombre": "Onion gravy",
+    "pais": "Reino Unido",
+    "region": "Europa",
+    "familia": "Reducciones y fondos",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "cebolla",
+      "caldo de carne",
+      "harina opcional"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0102",
+    "nombre": "Bread sauce",
+    "pais": "Reino Unido",
+    "region": "Europa",
+    "familia": "Ligadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "pan",
+      "leche",
+      "cebolla",
+      "clavo de olor"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0103",
+    "nombre": "Mint sauce",
+    "pais": "Reino Unido",
+    "region": "Europa",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "menta",
+      "vinagre",
+      "azúcar"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0104",
+    "nombre": "Apple sauce",
+    "pais": "Reino Unido",
+    "region": "Europa",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "manzana",
+      "azúcar",
+      "limón"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0105",
+    "nombre": "Cumberland sauce",
+    "pais": "Reino Unido",
+    "region": "Europa",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "grosella roja",
+      "porto",
+      "naranja",
+      "mostaza",
+      "jengibre"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0106",
+    "nombre": "Marie Rose",
+    "pais": "Reino Unido",
+    "region": "Europa",
+    "familia": "Emulsionadas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "mayonesa",
+      "kétchup",
+      "limón",
+      "worcestershire"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0107",
+    "nombre": "Worcestershire sauce",
+    "pais": "Reino Unido",
+    "region": "Europa",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "vinagre",
+      "melaza",
+      "anchoas",
+      "tamarindo",
+      "especias"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0108",
+    "nombre": "Jägersoße",
+    "pais": "Alemania",
+    "region": "Europa",
+    "familia": "Reducciones y fondos",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "champiñones",
+      "cebolla",
+      "caldo de carne",
+      "crema opcional"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0109",
+    "nombre": "Rahmsoße",
+    "pais": "Alemania",
+    "region": "Europa",
+    "familia": "Lácteas y quesos",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "crema",
+      "caldo",
+      "cebolla"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0110",
+    "nombre": "Frankfurter grüne Soße",
+    "pais": "Alemania",
+    "region": "Europa",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "hierbas verdes",
+      "crema agria",
+      "yogur",
+      "huevo duro"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0111",
+    "nombre": "Currysoße",
+    "pais": "Alemania",
+    "region": "Europa",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "kétchup",
+      "curry",
+      "vinagre",
+      "azúcar"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0112",
+    "nombre": "Gulaschsoße",
+    "pais": "Austria",
+    "region": "Europa",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "cebolla",
+      "pimentón",
+      "caldo de carne",
+      "comino"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0113",
+    "nombre": "Café de Paris butter",
+    "pais": "Suiza",
+    "region": "Europa",
+    "familia": "Mantecas y aceites",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "manteca",
+      "hierbas",
+      "mostaza",
+      "anchoas",
+      "especias"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0114",
+    "nombre": "Joppiesaus",
+    "pais": "Países Bajos",
+    "region": "Europa",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "mayonesa",
+      "cebolla",
+      "curry",
+      "mostaza"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0115",
+    "nombre": "Pindasaus",
+    "pais": "Países Bajos",
+    "region": "Europa",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "maní",
+      "leche de coco",
+      "kecap manis",
+      "chile"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0116",
+    "nombre": "Sauce andalouse",
+    "pais": "Bélgica",
+    "region": "Europa",
+    "familia": "Emulsionadas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "mayonesa",
+      "tomate",
+      "pimiento"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0117",
+    "nombre": "Sauce samouraï",
+    "pais": "Bélgica",
+    "region": "Europa",
+    "familia": "Emulsionadas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "mayonesa",
+      "chile",
+      "tomate"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0118",
+    "nombre": "Tzatziki",
+    "pais": "Grecia",
+    "region": "Europa",
+    "familia": "Lácteas y quesos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "yogur",
+      "pepino",
+      "ajo",
+      "eneldo",
+      "aceite de oliva"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0119",
+    "nombre": "Skordalia",
+    "pais": "Grecia",
+    "region": "Europa",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "ajo",
+      "papa o pan",
+      "aceite de oliva",
+      "vinagre"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0120",
+    "nombre": "Melitzanosalata",
+    "pais": "Grecia",
+    "region": "Europa",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "berenjena",
+      "ajo",
+      "limón",
+      "aceite de oliva"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0121",
+    "nombre": "Taramosalata",
+    "pais": "Grecia",
+    "region": "Europa",
+    "familia": "Emulsionadas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "huevas de pescado",
+      "pan o papa",
+      "aceite",
+      "limón"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0122",
+    "nombre": "Tirokafteri",
+    "pais": "Grecia",
+    "region": "Europa",
+    "familia": "Lácteas y quesos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "queso feta",
+      "chile",
+      "aceite de oliva",
+      "yogur opcional"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0123",
+    "nombre": "Ladolemono",
+    "pais": "Grecia",
+    "region": "Europa",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "aceite de oliva",
+      "limón",
+      "orégano"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0124",
+    "nombre": "Avgolemono",
+    "pais": "Grecia",
+    "region": "Europa",
+    "familia": "Ligadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "huevo",
+      "limón",
+      "caldo"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0125",
+    "nombre": "Gräddsås",
+    "pais": "Suecia",
+    "region": "Europa",
+    "familia": "Reducciones y fondos",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "caldo de carne",
+      "crema",
+      "manteca",
+      "harina"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0126",
+    "nombre": "Hovmästarsås",
+    "pais": "Suecia",
+    "region": "Europa",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "mostaza",
+      "eneldo",
+      "azúcar",
+      "vinagre",
+      "aceite"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0127",
+    "nombre": "Persillesovs",
+    "pais": "Dinamarca",
+    "region": "Europa",
+    "familia": "Ligadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "leche",
+      "manteca",
+      "harina",
+      "perejil"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0128",
+    "nombre": "Sos grzybowy",
+    "pais": "Polonia",
+    "region": "Europa",
+    "familia": "Lácteas y quesos",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "hongos silvestres",
+      "cebolla",
+      "crema"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0129",
+    "nombre": "Sos koperkowy",
+    "pais": "Polonia",
+    "region": "Europa",
+    "familia": "Lácteas y quesos",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "eneldo",
+      "crema",
+      "caldo",
+      "harina"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0130",
+    "nombre": "Svíčková omáčka",
+    "pais": "República Checa",
+    "region": "Europa",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "zanahoria",
+      "apio",
+      "cebolla",
+      "crema",
+      "caldo"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0131",
+    "nombre": "Koprová omáčka",
+    "pais": "República Checa",
+    "region": "Europa",
+    "familia": "Lácteas y quesos",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "eneldo",
+      "leche o crema",
+      "harina",
+      "vinagre"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0132",
+    "nombre": "Paprikás sauce",
+    "pais": "Hungría",
+    "region": "Europa",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "pimentón",
+      "cebolla",
+      "crema agria",
+      "caldo"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0133",
+    "nombre": "Lecsó",
+    "pais": "Hungría",
+    "region": "Europa",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "pimiento",
+      "tomate",
+      "cebolla",
+      "pimentón"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0134",
+    "nombre": "Ajvar",
+    "pais": "Serbia",
+    "region": "Europa",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "pimiento rojo",
+      "berenjena opcional",
+      "aceite",
+      "ajo"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0135",
+    "nombre": "Pindjur",
+    "pais": "Macedonia del Norte",
+    "region": "Europa",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "pimiento",
+      "tomate",
+      "berenjena",
+      "ajo"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0136",
+    "nombre": "Snezhanka",
+    "pais": "Bulgaria",
+    "region": "Europa",
+    "familia": "Lácteas y quesos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "yogur",
+      "pepino",
+      "ajo",
+      "eneldo",
+      "nueces opcionales"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0137",
+    "nombre": "Ponzu shōyu",
+    "pais": "Japón",
+    "region": "Asia oriental",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "salsa de soja",
+      "cítricos",
+      "mirin",
+      "dashi"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0138",
+    "nombre": "Goma dare",
+    "pais": "Japón",
+    "region": "Asia oriental",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "sésamo",
+      "salsa de soja",
+      "vinagre",
+      "azúcar"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0139",
+    "nombre": "Wafu dressing",
+    "pais": "Japón",
+    "region": "Asia oriental",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "salsa de soja",
+      "vinagre de arroz",
+      "aceite",
+      "cebolla"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0140",
+    "nombre": "Mentsuyu",
+    "pais": "Japón",
+    "region": "Asia oriental",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "dashi",
+      "salsa de soja",
+      "mirin",
+      "azúcar"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0141",
+    "nombre": "Tentsuyu",
+    "pais": "Japón",
+    "region": "Asia oriental",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "dashi",
+      "salsa de soja",
+      "mirin"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0142",
+    "nombre": "Warishita",
+    "pais": "Japón",
+    "region": "Asia oriental",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "salsa de soja",
+      "mirin",
+      "sake",
+      "azúcar"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0143",
+    "nombre": "Yakitori no tare",
+    "pais": "Japón",
+    "region": "Asia oriental",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "salsa de soja",
+      "mirin",
+      "sake",
+      "azúcar"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0144",
+    "nombre": "Kabayaki no tare",
+    "pais": "Japón",
+    "region": "Asia oriental",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "salsa de soja",
+      "mirin",
+      "sake",
+      "azúcar"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0145",
+    "nombre": "Teriyaki",
+    "pais": "Japón",
+    "region": "Asia oriental",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "salsa de soja",
+      "mirin",
+      "sake",
+      "azúcar"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0146",
+    "nombre": "Yakiniku no tare",
+    "pais": "Japón",
+    "region": "Asia oriental",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "salsa de soja",
+      "ajo",
+      "sésamo",
+      "manzana",
+      "azúcar"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0147",
+    "nombre": "Miso dare",
+    "pais": "Japón",
+    "region": "Asia oriental",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "miso",
+      "sake",
+      "mirin",
+      "azúcar"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0148",
+    "nombre": "Shio dare",
+    "pais": "Japón",
+    "region": "Asia oriental",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "sal",
+      "dashi",
+      "mirin"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0149",
+    "nombre": "Shōyu dare",
+    "pais": "Japón",
+    "region": "Asia oriental",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "salsa de soja",
+      "dashi",
+      "mirin"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0150",
+    "nombre": "Dengaku miso",
+    "pais": "Japón",
+    "region": "Asia oriental",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "miso",
+      "mirin",
+      "azúcar",
+      "sake"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0151",
+    "nombre": "Nanbanzu",
+    "pais": "Japón",
+    "region": "Asia oriental",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "vinagre de arroz",
+      "salsa de soja",
+      "azúcar",
+      "chile"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0152",
+    "nombre": "Amazu",
+    "pais": "Japón",
+    "region": "Asia oriental",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "vinagre de arroz",
+      "azúcar",
+      "sal"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0153",
+    "nombre": "Ankake",
+    "pais": "Japón",
+    "region": "Asia oriental",
+    "familia": "Ligadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "dashi o caldo",
+      "almidón",
+      "salsa de soja"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0154",
+    "nombre": "Tonkatsu sauce",
+    "pais": "Japón",
+    "region": "Asia oriental",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "frutas",
+      "verduras",
+      "vinagre",
+      "especias",
+      "azúcar"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0155",
+    "nombre": "Okonomiyaki sauce",
+    "pais": "Japón",
+    "region": "Asia oriental",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "frutas",
+      "verduras",
+      "salsa de soja",
+      "azúcar",
+      "vinagre"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0156",
+    "nombre": "Takoyaki sauce",
+    "pais": "Japón",
+    "region": "Asia oriental",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "frutas",
+      "verduras",
+      "salsa de soja",
+      "azúcar"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0157",
+    "nombre": "Mayonesa japonesa",
+    "pais": "Japón",
+    "region": "Asia oriental",
+    "familia": "Emulsionadas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "yema",
+      "aceite",
+      "vinagre de arroz"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0158",
+    "nombre": "Mentaiko mayonnaise",
+    "pais": "Japón",
+    "region": "Asia oriental",
+    "familia": "Emulsionadas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "mayonesa",
+      "huevas de abadejo condimentadas"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0159",
+    "nombre": "Rayu",
+    "pais": "Japón",
+    "region": "Asia oriental",
+    "familia": "Mantecas y aceites",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "aceite",
+      "chile",
+      "sésamo"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0160",
+    "nombre": "Mayu",
+    "pais": "Japón",
+    "region": "Asia oriental",
+    "familia": "Mantecas y aceites",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "aceite",
+      "ajo negro tostado"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0161",
+    "nombre": "Yuzu koshō",
+    "pais": "Japón",
+    "region": "Asia oriental",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "yuzu",
+      "chile",
+      "sal"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0162",
+    "nombre": "Sanbaizu",
+    "pais": "Japón",
+    "region": "Asia oriental",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "vinagre de arroz",
+      "salsa de soja",
+      "mirin o azúcar"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0163",
+    "nombre": "Mitarashi sauce",
+    "pais": "Japón",
+    "region": "Asia oriental",
+    "familia": "Dulces",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "salsa de soja",
+      "azúcar",
+      "almidón",
+      "agua"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0164",
+    "nombre": "Kuromitsu",
+    "pais": "Japón",
+    "region": "Asia oriental",
+    "familia": "Dulces",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "azúcar negro japonés",
+      "agua"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0165",
+    "nombre": "Hoisin",
+    "pais": "China",
+    "region": "Asia oriental",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "soja fermentada",
+      "azúcar",
+      "ajo",
+      "especias"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0166",
+    "nombre": "Oyster sauce",
+    "pais": "China",
+    "region": "Asia oriental",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "extracto de ostras",
+      "azúcar",
+      "sal",
+      "almidón"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0167",
+    "nombre": "Plum sauce",
+    "pais": "China",
+    "region": "Asia oriental",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "ciruela",
+      "azúcar",
+      "vinagre",
+      "jengibre"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0168",
+    "nombre": "Sweet and sour sauce",
+    "pais": "China",
+    "region": "Asia oriental",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "vinagre",
+      "azúcar",
+      "tomate opcional",
+      "almidón"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0169",
+    "nombre": "Char siu sauce",
+    "pais": "China",
+    "region": "Asia oriental",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "hoisin",
+      "salsa de soja",
+      "miel",
+      "cinco especias"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0170",
+    "nombre": "Shacha sauce",
+    "pais": "China",
+    "region": "Asia oriental",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "pescado seco",
+      "ajo",
+      "chalota",
+      "chile",
+      "aceite"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0171",
+    "nombre": "XO sauce",
+    "pais": "China",
+    "region": "Asia oriental",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "vieiras secas",
+      "camarones secos",
+      "chile",
+      "ajo",
+      "aceite"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0172",
+    "nombre": "Chili crisp",
+    "pais": "China",
+    "region": "Asia oriental",
+    "familia": "Mantecas y aceites",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "aceite",
+      "chile",
+      "ajo",
+      "chalota",
+      "soja fermentada opcional"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0173",
+    "nombre": "Black bean garlic sauce",
+    "pais": "China",
+    "region": "Asia oriental",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "douchi",
+      "ajo",
+      "salsa de soja",
+      "aceite"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0174",
+    "nombre": "Doubanjiang sauce",
+    "pais": "China",
+    "region": "Asia oriental",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "doubanjiang",
+      "ajo",
+      "jengibre",
+      "aceite"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0175",
+    "nombre": "Tianmianjiang",
+    "pais": "China",
+    "region": "Asia oriental",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "trigo fermentado",
+      "soja fermentada",
+      "azúcar"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0176",
+    "nombre": "Zhajiang",
+    "pais": "China",
+    "region": "Asia oriental",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "pasta de soja fermentada",
+      "cerdo",
+      "cebolla"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0177",
+    "nombre": "Yuxiang sauce",
+    "pais": "China",
+    "region": "Asia oriental",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "doubanjiang",
+      "ajo",
+      "jengibre",
+      "vinagre",
+      "azúcar"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0178",
+    "nombre": "Kung pao sauce",
+    "pais": "China",
+    "region": "Asia oriental",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "salsa de soja",
+      "vinagre",
+      "azúcar",
+      "chile",
+      "pimienta sichuan"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0179",
+    "nombre": "Mapo sauce",
+    "pais": "China",
+    "region": "Asia oriental",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "doubanjiang",
+      "douchi",
+      "chile",
+      "pimienta sichuan",
+      "caldo"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0180",
+    "nombre": "Salsa de sésamo china",
+    "pais": "China",
+    "region": "Asia oriental",
+    "familia": "Emulsionadas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "pasta de sésamo",
+      "agua",
+      "salsa de soja",
+      "vinagre"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0181",
+    "nombre": "Dumpling dipping sauce",
+    "pais": "China",
+    "region": "Asia oriental",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "vinagre negro",
+      "salsa de soja",
+      "jengibre",
+      "aceite de chile opcional"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0182",
+    "nombre": "Ginger scallion oil",
+    "pais": "China",
+    "region": "Asia oriental",
+    "familia": "Mantecas y aceites",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "jengibre",
+      "cebolla de verdeo",
+      "aceite"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0183",
+    "nombre": "Ssamjang",
+    "pais": "Corea del Sur",
+    "region": "Asia oriental",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "doenjang",
+      "gochujang",
+      "ajo",
+      "sésamo"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0184",
+    "nombre": "Chogochujang",
+    "pais": "Corea del Sur",
+    "region": "Asia oriental",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "gochujang",
+      "vinagre",
+      "azúcar"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0185",
+    "nombre": "Choganjang",
+    "pais": "Corea del Sur",
+    "region": "Asia oriental",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "salsa de soja",
+      "vinagre"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0186",
+    "nombre": "Yangnyeom chicken sauce",
+    "pais": "Corea del Sur",
+    "region": "Asia oriental",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "gochujang",
+      "kétchup",
+      "ajo",
+      "miel",
+      "salsa de soja"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0187",
+    "nombre": "Bulgogi marinade",
+    "pais": "Corea del Sur",
+    "region": "Asia oriental",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "salsa de soja",
+      "pera",
+      "ajo",
+      "azúcar",
+      "sésamo"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0188",
+    "nombre": "Galbi marinade",
+    "pais": "Corea del Sur",
+    "region": "Asia oriental",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "salsa de soja",
+      "pera",
+      "ajo",
+      "azúcar",
+      "mirin"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0189",
+    "nombre": "Jjajang",
+    "pais": "Corea del Sur",
+    "region": "Asia oriental",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "chunjang",
+      "cebolla",
+      "cerdo",
+      "caldo",
+      "almidón"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0190",
+    "nombre": "Bibimbap sauce",
+    "pais": "Corea del Sur",
+    "region": "Asia oriental",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "gochujang",
+      "sésamo",
+      "azúcar",
+      "vinagre"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0191",
+    "nombre": "Tteokbokki sauce",
+    "pais": "Corea del Sur",
+    "region": "Asia oriental",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "gochujang",
+      "gochugaru",
+      "azúcar",
+      "caldo"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0192",
+    "nombre": "Yangnyeom ganjang",
+    "pais": "Corea del Sur",
+    "region": "Asia oriental",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "salsa de soja",
+      "cebolla de verdeo",
+      "ajo",
+      "sésamo",
+      "chile"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0193",
+    "nombre": "Prik nam pla",
+    "pais": "Tailandia",
+    "region": "Sudeste asiático",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "salsa de pescado",
+      "chile",
+      "lima",
+      "ajo"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0194",
+    "nombre": "Nam jim jaew",
+    "pais": "Tailandia",
+    "region": "Sudeste asiático",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "salsa de pescado",
+      "tamarindo",
+      "lima",
+      "chile",
+      "arroz tostado"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0195",
+    "nombre": "Nam jim seafood",
+    "pais": "Tailandia",
+    "region": "Sudeste asiático",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "lima",
+      "chile",
+      "ajo",
+      "salsa de pescado",
+      "cilantro"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0196",
+    "nombre": "Nam jim gai",
+    "pais": "Tailandia",
+    "region": "Sudeste asiático",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "azúcar",
+      "vinagre",
+      "chile",
+      "ajo"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0197",
+    "nombre": "Nam prik num",
+    "pais": "Tailandia",
+    "region": "Sudeste asiático",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "chile verde",
+      "ajo",
+      "chalota",
+      "lima"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0198",
+    "nombre": "Nam prik ong",
+    "pais": "Tailandia",
+    "region": "Sudeste asiático",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "tomate",
+      "cerdo picado",
+      "chile",
+      "ajo"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0199",
+    "nombre": "Nam prik kapi",
+    "pais": "Tailandia",
+    "region": "Sudeste asiático",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "pasta de camarones",
+      "chile",
+      "lima",
+      "ajo"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0200",
+    "nombre": "Nam prik pao",
+    "pais": "Tailandia",
+    "region": "Sudeste asiático",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "chile tostado",
+      "ajo",
+      "chalota",
+      "azúcar",
+      "tamarindo"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0201",
+    "nombre": "Sriracha",
+    "pais": "Tailandia",
+    "region": "Sudeste asiático",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "chile",
+      "ajo",
+      "vinagre",
+      "azúcar"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0202",
+    "nombre": "Pad Thai sauce",
+    "pais": "Tailandia",
+    "region": "Sudeste asiático",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "tamarindo",
+      "salsa de pescado",
+      "azúcar de palma"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0203",
+    "nombre": "Red curry paste",
+    "pais": "Tailandia",
+    "region": "Sudeste asiático",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "chile rojo",
+      "lemongrass",
+      "galanga",
+      "ajo",
+      "chalota",
+      "pasta de camarones"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0204",
+    "nombre": "Green curry paste",
+    "pais": "Tailandia",
+    "region": "Sudeste asiático",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "chile verde",
+      "lemongrass",
+      "galanga",
+      "ajo",
+      "chalota",
+      "pasta de camarones"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0205",
+    "nombre": "Massaman curry paste",
+    "pais": "Tailandia",
+    "region": "Sudeste asiático",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "chile seco",
+      "comino",
+      "cilantro",
+      "cardamomo",
+      "lemongrass"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0206",
+    "nombre": "Nước chấm",
+    "pais": "Vietnam",
+    "region": "Sudeste asiático",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "salsa de pescado",
+      "lima",
+      "azúcar",
+      "ajo",
+      "chile",
+      "agua"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0207",
+    "nombre": "Nước mắm gừng",
+    "pais": "Vietnam",
+    "region": "Sudeste asiático",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "salsa de pescado",
+      "jengibre",
+      "azúcar",
+      "lima"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0208",
+    "nombre": "Nước mắm me",
+    "pais": "Vietnam",
+    "region": "Sudeste asiático",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "salsa de pescado",
+      "tamarindo",
+      "azúcar",
+      "chile"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0209",
+    "nombre": "Mắm nêm",
+    "pais": "Vietnam",
+    "region": "Sudeste asiático",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "pescado fermentado",
+      "piña",
+      "ajo",
+      "chile",
+      "lima"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0210",
+    "nombre": "Peanut dipping sauce vietnamita",
+    "pais": "Vietnam",
+    "region": "Sudeste asiático",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "maní",
+      "hoisin",
+      "ajo",
+      "agua"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0211",
+    "nombre": "Sa tế vietnamita",
+    "pais": "Vietnam",
+    "region": "Sudeste asiático",
+    "familia": "Mantecas y aceites",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "chile",
+      "lemongrass",
+      "ajo",
+      "aceite"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0212",
+    "nombre": "Sambal oelek",
+    "pais": "Indonesia",
+    "region": "Sudeste asiático",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "chile",
+      "sal",
+      "vinagre opcional"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0213",
+    "nombre": "Sambal terasi",
+    "pais": "Indonesia",
+    "region": "Sudeste asiático",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "chile",
+      "pasta de camarones",
+      "tomate",
+      "lima"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0214",
+    "nombre": "Sambal matah",
+    "pais": "Indonesia",
+    "region": "Sudeste asiático",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "chalota",
+      "lemongrass",
+      "chile",
+      "lima",
+      "aceite de coco"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0215",
+    "nombre": "Sambal bajak",
+    "pais": "Indonesia",
+    "region": "Sudeste asiático",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "chile",
+      "chalota",
+      "ajo",
+      "tomate",
+      "pasta de camarones"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0216",
+    "nombre": "Sambal ijo",
+    "pais": "Indonesia",
+    "region": "Sudeste asiático",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "chile verde",
+      "tomate verde",
+      "chalota",
+      "aceite"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0217",
+    "nombre": "Sambal kecap",
+    "pais": "Indonesia",
+    "region": "Sudeste asiático",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "kecap manis",
+      "chile",
+      "chalota",
+      "lima"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0218",
+    "nombre": "Sambal bawang",
+    "pais": "Indonesia",
+    "region": "Sudeste asiático",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "chile",
+      "ajo",
+      "aceite"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0219",
+    "nombre": "Sambal mangga",
+    "pais": "Indonesia",
+    "region": "Sudeste asiático",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "mango verde",
+      "chile",
+      "pasta de camarones",
+      "azúcar"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0220",
+    "nombre": "Bumbu kacang",
+    "pais": "Indonesia",
+    "region": "Sudeste asiático",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "maní",
+      "chile",
+      "ajo",
+      "azúcar de palma",
+      "kecap manis"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0221",
+    "nombre": "Kecap manis",
+    "pais": "Indonesia",
+    "region": "Sudeste asiático",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "salsa de soja",
+      "azúcar de palma",
+      "especias"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0222",
+    "nombre": "Sambal belacan",
+    "pais": "Malasia",
+    "region": "Sudeste asiático",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "pasta de camarones",
+      "chile",
+      "lima"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0223",
+    "nombre": "Sambal tumis",
+    "pais": "Malasia",
+    "region": "Sudeste asiático",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "chile",
+      "chalota",
+      "pasta de camarones",
+      "tamarindo",
+      "azúcar"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0224",
+    "nombre": "Kuah kacang",
+    "pais": "Malasia",
+    "region": "Sudeste asiático",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "maní",
+      "leche de coco",
+      "lemongrass",
+      "chile",
+      "azúcar"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0225",
+    "nombre": "Hainanese chili sauce",
+    "pais": "Singapur",
+    "region": "Sudeste asiático",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "chile",
+      "ajo",
+      "jengibre",
+      "lima",
+      "caldo de pollo"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0226",
+    "nombre": "Toyomansi",
+    "pais": "Filipinas",
+    "region": "Sudeste asiático",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "salsa de soja",
+      "calamansi",
+      "chile opcional"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0227",
+    "nombre": "Banana ketchup",
+    "pais": "Filipinas",
+    "region": "Sudeste asiático",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "banana",
+      "vinagre",
+      "azúcar",
+      "especias"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0228",
+    "nombre": "Lechon sauce",
+    "pais": "Filipinas",
+    "region": "Sudeste asiático",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "hígado",
+      "vinagre",
+      "azúcar",
+      "pan rallado",
+      "especias"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0229",
+    "nombre": "Suka pinakurat",
+    "pais": "Filipinas",
+    "region": "Sudeste asiático",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "vinagre de coco",
+      "chile",
+      "ajo",
+      "jengibre"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0230",
+    "nombre": "Hari chutney",
+    "pais": "India",
+    "region": "Asia meridional",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "cilantro",
+      "menta",
+      "chile",
+      "lima"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0231",
+    "nombre": "Pudina chutney",
+    "pais": "India",
+    "region": "Asia meridional",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "menta",
+      "cilantro",
+      "chile",
+      "lima"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0232",
+    "nombre": "Imli chutney",
+    "pais": "India",
+    "region": "Asia meridional",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "tamarindo",
+      "jaggery",
+      "comino",
+      "chile"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0233",
+    "nombre": "Nariyal chutney",
+    "pais": "India",
+    "region": "Asia meridional",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "coco",
+      "chile verde",
+      "jengibre",
+      "semillas de mostaza"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0234",
+    "nombre": "Tomato chutney",
+    "pais": "India",
+    "region": "Asia meridional",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "tomate",
+      "cebolla",
+      "chile",
+      "especias"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0235",
+    "nombre": "Peanut chutney",
+    "pais": "India",
+    "region": "Asia meridional",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "maní",
+      "chile",
+      "ajo",
+      "tamarindo"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0236",
+    "nombre": "Mango chutney",
+    "pais": "India",
+    "region": "Asia meridional",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "mango",
+      "vinagre",
+      "azúcar",
+      "jengibre",
+      "especias"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0237",
+    "nombre": "Cucumber raita",
+    "pais": "India",
+    "region": "Asia meridional",
+    "familia": "Lácteas y quesos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "yogur",
+      "pepino",
+      "comino",
+      "cilantro"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0238",
+    "nombre": "Mint raita",
+    "pais": "India",
+    "region": "Asia meridional",
+    "familia": "Lácteas y quesos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "yogur",
+      "menta",
+      "comino"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0239",
+    "nombre": "Boondi raita",
+    "pais": "India",
+    "region": "Asia meridional",
+    "familia": "Lácteas y quesos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "yogur",
+      "boondi",
+      "comino",
+      "chile"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0240",
+    "nombre": "Makhani gravy",
+    "pais": "India",
+    "region": "Asia meridional",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "tomate",
+      "manteca",
+      "crema",
+      "fenogreco",
+      "garam masala"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0241",
+    "nombre": "Tikka masala sauce",
+    "pais": "India",
+    "region": "Asia meridional",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "tomate",
+      "crema",
+      "ajo",
+      "jengibre",
+      "garam masala"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0242",
+    "nombre": "Korma sauce",
+    "pais": "India",
+    "region": "Asia meridional",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "yogur o crema",
+      "frutos secos",
+      "cebolla",
+      "especias"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0243",
+    "nombre": "Vindaloo sauce",
+    "pais": "India",
+    "region": "Asia meridional",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "vinagre",
+      "ajo",
+      "chile",
+      "especias"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0244",
+    "nombre": "Rogan josh gravy",
+    "pais": "India",
+    "region": "Asia meridional",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "yogur",
+      "especias",
+      "cebolla",
+      "chile"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0245",
+    "nombre": "Saag sauce",
+    "pais": "India",
+    "region": "Asia meridional",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "espinaca o hojas verdes",
+      "ajo",
+      "jengibre",
+      "especias"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0246",
+    "nombre": "Momo achar",
+    "pais": "Nepal",
+    "region": "Asia meridional",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "tomate",
+      "sésamo",
+      "chile",
+      "ajo"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0247",
+    "nombre": "Timur ko achar",
+    "pais": "Nepal",
+    "region": "Asia meridional",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "pimienta timur",
+      "chile",
+      "tomate",
+      "ajo"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0248",
+    "nombre": "Toum",
+    "pais": "Líbano",
+    "region": "Oriente Medio y Cáucaso",
+    "familia": "Emulsionadas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "ajo",
+      "aceite",
+      "limón",
+      "sal"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0249",
+    "nombre": "Tarator libanés",
+    "pais": "Líbano",
+    "region": "Oriente Medio y Cáucaso",
+    "familia": "Emulsionadas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "tahini",
+      "limón",
+      "ajo",
+      "agua"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0250",
+    "nombre": "Hummus",
+    "pais": "Líbano",
+    "region": "Oriente Medio y Cáucaso",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "garbanzos",
+      "tahini",
+      "ajo",
+      "limón",
+      "aceite de oliva"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0251",
+    "nombre": "Baba ghanoush",
+    "pais": "Líbano",
+    "region": "Oriente Medio y Cáucaso",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "berenjena",
+      "tahini",
+      "limón",
+      "ajo"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0252",
+    "nombre": "Muhammara",
+    "pais": "Siria",
+    "region": "Oriente Medio y Cáucaso",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "pimiento rojo",
+      "nueces",
+      "melaza de granada",
+      "pan rallado"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0253",
+    "nombre": "Zhoug verde",
+    "pais": "Israel",
+    "region": "Oriente Medio y Cáucaso",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "cilantro",
+      "chile verde",
+      "ajo",
+      "cardamomo"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0254",
+    "nombre": "Matbucha",
+    "pais": "Israel",
+    "region": "Oriente Medio y Cáucaso",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "tomate",
+      "pimiento",
+      "ajo",
+      "chile",
+      "aceite"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0255",
+    "nombre": "Tahini verde",
+    "pais": "Israel",
+    "region": "Oriente Medio y Cáucaso",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "tahini",
+      "perejil",
+      "ajo",
+      "limón",
+      "agua"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0256",
+    "nombre": "Amba",
+    "pais": "Irak",
+    "region": "Oriente Medio y Cáucaso",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "mango verde",
+      "fenogreco",
+      "mostaza",
+      "cúrcuma",
+      "vinagre"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0257",
+    "nombre": "Dibs rumman",
+    "pais": "Palestina",
+    "region": "Oriente Medio y Cáucaso",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "jugo de granada",
+      "azúcar opcional",
+      "limón opcional"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0258",
+    "nombre": "Haydari",
+    "pais": "Turquía",
+    "region": "Oriente Medio y Cáucaso",
+    "familia": "Lácteas y quesos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "yogur espeso",
+      "ajo",
+      "eneldo",
+      "menta",
+      "queso feta opcional"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0259",
+    "nombre": "Cacık",
+    "pais": "Turquía",
+    "region": "Oriente Medio y Cáucaso",
+    "familia": "Lácteas y quesos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "yogur",
+      "pepino",
+      "ajo",
+      "menta",
+      "agua"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0260",
+    "nombre": "Acılı ezme",
+    "pais": "Turquía",
+    "region": "Oriente Medio y Cáucaso",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "tomate",
+      "pimiento",
+      "chile",
+      "cebolla",
+      "perejil"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0261",
+    "nombre": "Acuka",
+    "pais": "Turquía",
+    "region": "Oriente Medio y Cáucaso",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "pimiento",
+      "nueces",
+      "ajo",
+      "pan rallado",
+      "especias"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0262",
+    "nombre": "İskender sosu",
+    "pais": "Turquía",
+    "region": "Oriente Medio y Cáucaso",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "tomate",
+      "manteca",
+      "pimentón",
+      "caldo"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0263",
+    "nombre": "Mast-o-khiar",
+    "pais": "Irán",
+    "region": "Oriente Medio y Cáucaso",
+    "familia": "Lácteas y quesos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "yogur",
+      "pepino",
+      "menta",
+      "nueces",
+      "ajo opcional"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0264",
+    "nombre": "Fesenjan sauce",
+    "pais": "Irán",
+    "region": "Oriente Medio y Cáucaso",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "nueces",
+      "melaza de granada",
+      "cebolla",
+      "caldo"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0265",
+    "nombre": "Tkemali",
+    "pais": "Georgia",
+    "region": "Oriente Medio y Cáucaso",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "ciruela ácida",
+      "ajo",
+      "cilantro",
+      "eneldo",
+      "chile"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0266",
+    "nombre": "Satsebeli",
+    "pais": "Georgia",
+    "region": "Oriente Medio y Cáucaso",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "tomate",
+      "ajo",
+      "cilantro",
+      "chile"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0267",
+    "nombre": "Satsivi",
+    "pais": "Georgia",
+    "region": "Oriente Medio y Cáucaso",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "nueces",
+      "ajo",
+      "caldo",
+      "especias"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0268",
+    "nombre": "Bazhe",
+    "pais": "Georgia",
+    "region": "Oriente Medio y Cáucaso",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "nueces",
+      "ajo",
+      "agua",
+      "especias"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0269",
+    "nombre": "Ajika",
+    "pais": "Georgia",
+    "region": "Oriente Medio y Cáucaso",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "chile",
+      "ajo",
+      "cilantro",
+      "especias"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0270",
+    "nombre": "Chermoula",
+    "pais": "Marruecos",
+    "region": "África",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "cilantro",
+      "perejil",
+      "ajo",
+      "comino",
+      "limón",
+      "aceite de oliva"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0271",
+    "nombre": "Harissa",
+    "pais": "Túnez",
+    "region": "África",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "chile",
+      "ajo",
+      "alcaravea",
+      "cilantro",
+      "comino",
+      "aceite de oliva"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0272",
+    "nombre": "Dersa",
+    "pais": "Argelia",
+    "region": "África",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "ajo",
+      "chile",
+      "pimentón",
+      "comino",
+      "aceite de oliva"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0273",
+    "nombre": "Zaalouk",
+    "pais": "Marruecos",
+    "region": "África",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "berenjena",
+      "tomate",
+      "ajo",
+      "pimentón",
+      "comino"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0274",
+    "nombre": "Taktouka",
+    "pais": "Marruecos",
+    "region": "África",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "pimiento",
+      "tomate",
+      "ajo",
+      "comino",
+      "aceite de oliva"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0275",
+    "nombre": "Duqqa",
+    "pais": "Egipto",
+    "region": "África",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "frutos secos",
+      "sésamo",
+      "cilantro",
+      "comino"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0276",
+    "nombre": "Tahina egipcia",
+    "pais": "Egipto",
+    "region": "África",
+    "familia": "Emulsionadas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "tahini",
+      "limón",
+      "ajo",
+      "agua"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0277",
+    "nombre": "Shito",
+    "pais": "Ghana",
+    "region": "África",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "chile",
+      "camarones secos",
+      "pescado seco",
+      "jengibre",
+      "aceite"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0278",
+    "nombre": "Ata dindin",
+    "pais": "Nigeria",
+    "region": "África",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "tomate",
+      "pimiento rojo",
+      "chile",
+      "cebolla",
+      "aceite"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0279",
+    "nombre": "Ayamase",
+    "pais": "Nigeria",
+    "region": "África",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "pimiento verde",
+      "chile",
+      "cebolla",
+      "aceite de palma",
+      "algarroba fermentada"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0280",
+    "nombre": "Egusi sauce",
+    "pais": "Nigeria",
+    "region": "África",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "semillas de melón",
+      "hojas verdes",
+      "aceite de palma",
+      "chile"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0281",
+    "nombre": "Mafé sauce",
+    "pais": "Senegal",
+    "region": "África",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "maní",
+      "tomate",
+      "cebolla",
+      "caldo",
+      "chile"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0282",
+    "nombre": "Yassa sauce",
+    "pais": "Senegal",
+    "region": "África",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "cebolla",
+      "limón",
+      "mostaza",
+      "ajo"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0283",
+    "nombre": "Moambe",
+    "pais": "Congo",
+    "region": "África",
+    "familia": "Reducciones y fondos",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "nuez de palma",
+      "cebolla",
+      "ajo",
+      "chile"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0284",
+    "nombre": "Awaze",
+    "pais": "Etiopía",
+    "region": "África",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "berbere",
+      "tej o agua",
+      "aceite"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0285",
+    "nombre": "Basbaas",
+    "pais": "Somalia",
+    "region": "África",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "chile",
+      "ajo",
+      "cilantro",
+      "limón"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0286",
+    "nombre": "Peri-peri sauce",
+    "pais": "Sudáfrica",
+    "region": "África",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "chile ojo de pájaro",
+      "ajo",
+      "limón",
+      "vinagre",
+      "aceite"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0287",
+    "nombre": "Chakalaka",
+    "pais": "Sudáfrica",
+    "region": "África",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "cebolla",
+      "pimiento",
+      "zanahoria",
+      "tomate",
+      "chile"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0288",
+    "nombre": "Monkey gland sauce",
+    "pais": "Sudáfrica",
+    "region": "África",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "tomate",
+      "cebolla",
+      "chutney",
+      "worcestershire"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0289",
+    "nombre": "Salsa roja mexicana",
+    "pais": "México",
+    "region": "América del Norte",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "tomate",
+      "chile",
+      "cebolla",
+      "ajo",
+      "cilantro"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0290",
+    "nombre": "Salsa verde mexicana",
+    "pais": "México",
+    "region": "América del Norte",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "tomatillo",
+      "chile",
+      "cebolla",
+      "ajo",
+      "cilantro"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0291",
+    "nombre": "Salsa ranchera",
+    "pais": "México",
+    "region": "América del Norte",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "tomate",
+      "chile",
+      "cebolla",
+      "ajo"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0292",
+    "nombre": "Salsa taquera",
+    "pais": "México",
+    "region": "América del Norte",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "tomatillo o tomate",
+      "chile",
+      "ajo",
+      "cebolla"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0293",
+    "nombre": "Salsa molcajeteada",
+    "pais": "México",
+    "region": "América del Norte",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "tomate",
+      "chile",
+      "ajo",
+      "sal"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0294",
+    "nombre": "Salsa borracha",
+    "pais": "México",
+    "region": "América del Norte",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "chile pasilla",
+      "cerveza o pulque",
+      "tomate",
+      "ajo"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0295",
+    "nombre": "Salsa macha",
+    "pais": "México",
+    "region": "América del Norte",
+    "familia": "Mantecas y aceites",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "chile seco",
+      "aceite",
+      "ajo",
+      "maní o semillas"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0296",
+    "nombre": "Salsa de chile de árbol",
+    "pais": "México",
+    "region": "América del Norte",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "chile de árbol",
+      "ajo",
+      "tomate o tomatillo"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0297",
+    "nombre": "Salsa de chipotle",
+    "pais": "México",
+    "region": "América del Norte",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "chipotle",
+      "tomate",
+      "ajo",
+      "cebolla"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0298",
+    "nombre": "Salsa de habanero",
+    "pais": "México",
+    "region": "América del Norte",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "habanero",
+      "lima",
+      "cebolla",
+      "sal"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0299",
+    "nombre": "Xnipec",
+    "pais": "México",
+    "region": "América del Norte",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "habanero",
+      "cebolla morada",
+      "naranja agria",
+      "orégano"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0300",
+    "nombre": "Sikil pak",
+    "pais": "México",
+    "region": "América del Norte",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "pepitas de calabaza",
+      "tomate",
+      "cilantro",
+      "chile"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0301",
+    "nombre": "Chiltomate",
+    "pais": "México",
+    "region": "América del Norte",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "tomate",
+      "habanero",
+      "cebolla",
+      "sal"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0302",
+    "nombre": "Salsa de cacahuate mexicana",
+    "pais": "México",
+    "region": "América del Norte",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "maní",
+      "chile seco",
+      "ajo",
+      "aceite"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0303",
+    "nombre": "Salsa de aguacate",
+    "pais": "México",
+    "region": "América del Norte",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "aguacate",
+      "tomatillo",
+      "chile",
+      "cilantro"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0304",
+    "nombre": "Guacamole",
+    "pais": "México",
+    "region": "América del Norte",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "aguacate",
+      "lima",
+      "cebolla",
+      "cilantro",
+      "chile"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0305",
+    "nombre": "Pico de gallo",
+    "pais": "México",
+    "region": "América del Norte",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "tomate",
+      "cebolla",
+      "cilantro",
+      "chile",
+      "lima"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0306",
+    "nombre": "Salsa de mango y habanero",
+    "pais": "México",
+    "region": "América del Norte",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "mango",
+      "habanero",
+      "lima",
+      "azúcar opcional"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0307",
+    "nombre": "Mole poblano",
+    "pais": "México",
+    "region": "América del Norte",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "chiles secos",
+      "frutos secos",
+      "semillas",
+      "especias",
+      "chocolate",
+      "tomate"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0308",
+    "nombre": "Mole negro oaxaqueño",
+    "pais": "México",
+    "region": "América del Norte",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "chiles chilhuacle",
+      "semillas",
+      "especias",
+      "chocolate",
+      "frutas"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0309",
+    "nombre": "Mole verde",
+    "pais": "México",
+    "region": "América del Norte",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "pepitas de calabaza",
+      "tomatillo",
+      "cilantro",
+      "epazote",
+      "chile"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0310",
+    "nombre": "Mole amarillo",
+    "pais": "México",
+    "region": "América del Norte",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "chile guajillo",
+      "masa de maíz",
+      "tomatillo",
+      "especias"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0311",
+    "nombre": "Mole coloradito",
+    "pais": "México",
+    "region": "América del Norte",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "chile ancho",
+      "guajillo",
+      "tomate",
+      "especias",
+      "pan"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0312",
+    "nombre": "Pipián verde",
+    "pais": "México",
+    "region": "América del Norte",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "pepitas de calabaza",
+      "tomatillo",
+      "chile",
+      "cilantro"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0313",
+    "nombre": "Pipián rojo",
+    "pais": "México",
+    "region": "América del Norte",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "pepitas de calabaza",
+      "chiles secos",
+      "tomate",
+      "ajo"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0314",
+    "nombre": "Salsa de nogada",
+    "pais": "México",
+    "region": "América del Norte",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "nueces",
+      "leche",
+      "queso fresco",
+      "jerez opcional"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0315",
+    "nombre": "Recado rojo",
+    "pais": "México",
+    "region": "América del Norte",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "achiote",
+      "ajo",
+      "comino",
+      "pimienta",
+      "naranja agria"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0316",
+    "nombre": "Recado negro",
+    "pais": "México",
+    "region": "América del Norte",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "chiles quemados",
+      "achiote",
+      "especias",
+      "ajo"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0317",
+    "nombre": "Kansas City BBQ sauce",
+    "pais": "Estados Unidos",
+    "region": "América del Norte",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "tomate",
+      "melaza",
+      "vinagre",
+      "azúcar",
+      "especias"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0318",
+    "nombre": "Carolina vinegar BBQ sauce",
+    "pais": "Estados Unidos",
+    "region": "América del Norte",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "vinagre",
+      "chile",
+      "azúcar",
+      "sal"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0319",
+    "nombre": "Carolina gold BBQ sauce",
+    "pais": "Estados Unidos",
+    "region": "América del Norte",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "mostaza",
+      "vinagre",
+      "azúcar",
+      "especias"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0320",
+    "nombre": "Alabama white sauce",
+    "pais": "Estados Unidos",
+    "region": "América del Norte",
+    "familia": "Emulsionadas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "mayonesa",
+      "vinagre",
+      "rábano picante",
+      "pimienta"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0321",
+    "nombre": "Memphis BBQ sauce",
+    "pais": "Estados Unidos",
+    "region": "América del Norte",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "tomate",
+      "vinagre",
+      "azúcar",
+      "molasses",
+      "especias"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0322",
+    "nombre": "Ranch dressing",
+    "pais": "Estados Unidos",
+    "region": "América del Norte",
+    "familia": "Emulsionadas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "mayonesa",
+      "buttermilk",
+      "ajo",
+      "cebolla",
+      "eneldo",
+      "perejil"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0323",
+    "nombre": "Blue cheese dressing",
+    "pais": "Estados Unidos",
+    "region": "América del Norte",
+    "familia": "Emulsionadas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "queso azul",
+      "crema agria",
+      "mayonesa",
+      "limón"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0324",
+    "nombre": "Thousand Island",
+    "pais": "Estados Unidos",
+    "region": "América del Norte",
+    "familia": "Emulsionadas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "mayonesa",
+      "kétchup",
+      "pepinillos",
+      "huevo duro opcional"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0325",
+    "nombre": "Green goddess",
+    "pais": "Estados Unidos",
+    "region": "América del Norte",
+    "familia": "Emulsionadas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "mayonesa",
+      "crema agria",
+      "anchoas",
+      "perejil",
+      "cebollino"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0326",
+    "nombre": "Caesar dressing",
+    "pais": "Estados Unidos",
+    "region": "América del Norte",
+    "familia": "Emulsionadas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "yema",
+      "anchoas",
+      "ajo",
+      "parmesano",
+      "limón",
+      "aceite"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0327",
+    "nombre": "Buffalo sauce",
+    "pais": "Estados Unidos",
+    "region": "América del Norte",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "salsa picante",
+      "manteca",
+      "vinagre"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0328",
+    "nombre": "Honey mustard",
+    "pais": "Estados Unidos",
+    "region": "América del Norte",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "mostaza",
+      "miel",
+      "mayonesa opcional"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0329",
+    "nombre": "Louisiana hot sauce",
+    "pais": "Estados Unidos",
+    "region": "América del Norte",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "chile cayena",
+      "vinagre",
+      "sal"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0330",
+    "nombre": "Cajun remoulade",
+    "pais": "Estados Unidos",
+    "region": "América del Norte",
+    "familia": "Emulsionadas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "mayonesa",
+      "mostaza",
+      "pepinillos",
+      "alcaparras",
+      "especias cajún"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0331",
+    "nombre": "Sausage gravy",
+    "pais": "Estados Unidos",
+    "region": "América del Norte",
+    "familia": "Ligadas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "salchicha",
+      "harina",
+      "leche",
+      "pimienta"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0332",
+    "nombre": "Red-eye gravy",
+    "pais": "Estados Unidos",
+    "region": "América del Norte",
+    "familia": "Reducciones y fondos",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "café",
+      "jugo de cocción de jamón"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0333",
+    "nombre": "Nacho cheese sauce",
+    "pais": "Estados Unidos",
+    "region": "América del Norte",
+    "familia": "Lácteas y quesos",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "queso",
+      "leche",
+      "almidón o emulsionante",
+      "chile"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0334",
+    "nombre": "Poutine gravy",
+    "pais": "Canadá",
+    "region": "América del Norte",
+    "familia": "Reducciones y fondos",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "caldo de carne",
+      "caldo de ave",
+      "harina",
+      "manteca"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0335",
+    "nombre": "Donair sauce",
+    "pais": "Canadá",
+    "region": "América del Norte",
+    "familia": "Emulsionadas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "leche evaporada",
+      "azúcar",
+      "vinagre",
+      "ajo"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0336",
+    "nombre": "Honey dill sauce",
+    "pais": "Canadá",
+    "region": "América del Norte",
+    "familia": "Emulsionadas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "miel",
+      "mayonesa",
+      "eneldo"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0337",
+    "nombre": "Chirmol",
+    "pais": "Guatemala",
+    "region": "Centroamérica y Caribe",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "tomate",
+      "cebolla",
+      "cilantro",
+      "lima",
+      "chile"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0338",
+    "nombre": "Salsa roja para pupusas",
+    "pais": "El Salvador",
+    "region": "Centroamérica y Caribe",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "tomate",
+      "cebolla",
+      "ajo",
+      "orégano"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0339",
+    "nombre": "Salsa Lizano",
+    "pais": "Costa Rica",
+    "region": "Centroamérica y Caribe",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "vegetales",
+      "especias",
+      "vinagre",
+      "azúcar"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0340",
+    "nombre": "Mojo criollo cubano",
+    "pais": "Cuba",
+    "region": "Centroamérica y Caribe",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "naranja agria",
+      "ajo",
+      "orégano",
+      "aceite"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0341",
+    "nombre": "Sofrito puertorriqueño",
+    "pais": "Puerto Rico",
+    "region": "Centroamérica y Caribe",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "ají dulce",
+      "culantro",
+      "cebolla",
+      "ajo",
+      "pimiento"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0342",
+    "nombre": "Pique boricua",
+    "pais": "Puerto Rico",
+    "region": "Centroamérica y Caribe",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "chile",
+      "vinagre",
+      "ajo",
+      "especias"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0343",
+    "nombre": "Jerk sauce",
+    "pais": "Jamaica",
+    "region": "Centroamérica y Caribe",
+    "familia": "Fermentadas y especiadas",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "chile scotch bonnet",
+      "pimienta de Jamaica",
+      "tomillo",
+      "cebolla de verdeo",
+      "ajo"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0344",
+    "nombre": "Sòs ti malice",
+    "pais": "Haití",
+    "region": "Centroamérica y Caribe",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "cebolla",
+      "chalota",
+      "chile",
+      "vinagre",
+      "lima"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0345",
+    "nombre": "Green seasoning",
+    "pais": "Trinidad y Tobago",
+    "region": "Centroamérica y Caribe",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "culantro",
+      "perejil",
+      "cebolla de verdeo",
+      "ajo",
+      "pimiento"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0346",
+    "nombre": "Chimichurri",
+    "pais": "Argentina",
+    "region": "América del Sur",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "perejil",
+      "ajo",
+      "orégano",
+      "vinagre",
+      "aceite",
+      "ají molido"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0347",
+    "nombre": "Salsa criolla argentina",
+    "pais": "Argentina",
+    "region": "América del Sur",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "cebolla",
+      "pimiento",
+      "tomate",
+      "vinagre",
+      "aceite"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0348",
+    "nombre": "Salsa golf",
+    "pais": "Argentina",
+    "region": "América del Sur",
+    "familia": "Emulsionadas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "mayonesa",
+      "kétchup"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0349",
+    "nombre": "Provenzal argentina",
+    "pais": "Argentina",
+    "region": "América del Sur",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "ajo",
+      "perejil",
+      "aceite"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0350",
+    "nombre": "Tuco",
+    "pais": "Argentina",
+    "region": "América del Sur",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "tomate",
+      "cebolla",
+      "ajo",
+      "carne opcional"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0351",
+    "nombre": "Salsa Caruso",
+    "pais": "Uruguay",
+    "region": "América del Sur",
+    "familia": "Lácteas y quesos",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "crema",
+      "champiñones",
+      "jamón",
+      "extracto de carne"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0352",
+    "nombre": "Molho à campanha",
+    "pais": "Brasil",
+    "region": "América del Sur",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "tomate",
+      "cebolla",
+      "pimiento",
+      "vinagre",
+      "aceite"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0353",
+    "nombre": "Molho de pimenta",
+    "pais": "Brasil",
+    "region": "América del Sur",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "chile",
+      "vinagre",
+      "ajo",
+      "sal"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0354",
+    "nombre": "Molho de maracujá",
+    "pais": "Brasil",
+    "region": "América del Sur",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "maracuyá",
+      "azúcar",
+      "manteca"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0355",
+    "nombre": "Molho rosé",
+    "pais": "Brasil",
+    "region": "América del Sur",
+    "familia": "Emulsionadas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "mayonesa",
+      "kétchup",
+      "crema opcional"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0356",
+    "nombre": "Salsa huancaína",
+    "pais": "Perú",
+    "region": "América del Sur",
+    "familia": "Lácteas y quesos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "ají amarillo",
+      "queso fresco",
+      "leche",
+      "galletas",
+      "aceite"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0357",
+    "nombre": "Ocopa arequipeña",
+    "pais": "Perú",
+    "region": "América del Sur",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "huacatay",
+      "maní",
+      "ají mirasol",
+      "queso fresco",
+      "leche"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0358",
+    "nombre": "Ají de pollería",
+    "pais": "Perú",
+    "region": "América del Sur",
+    "familia": "Emulsionadas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "ají amarillo",
+      "mayonesa",
+      "ajo",
+      "lima"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0359",
+    "nombre": "Salsa criolla peruana",
+    "pais": "Perú",
+    "region": "América del Sur",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "cebolla morada",
+      "ají limo",
+      "lima",
+      "cilantro"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0360",
+    "nombre": "Leche de tigre",
+    "pais": "Perú",
+    "region": "América del Sur",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "jugo de pescado",
+      "lima",
+      "ají",
+      "cebolla",
+      "cilantro"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0361",
+    "nombre": "Uchucuta",
+    "pais": "Perú",
+    "region": "América del Sur",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "rocoto",
+      "huacatay",
+      "maní",
+      "ajo"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0362",
+    "nombre": "Llajwa",
+    "pais": "Bolivia",
+    "region": "América del Sur",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "tomate",
+      "locoto",
+      "quirquiña",
+      "sal"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0363",
+    "nombre": "Pebre",
+    "pais": "Chile",
+    "region": "América del Sur",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "tomate",
+      "cebolla",
+      "cilantro",
+      "ají",
+      "vinagre"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0364",
+    "nombre": "Mayonesa de merkén",
+    "pais": "Chile",
+    "region": "América del Sur",
+    "familia": "Emulsionadas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "mayonesa",
+      "merkén",
+      "limón"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0365",
+    "nombre": "Hogao",
+    "pais": "Colombia",
+    "region": "América del Sur",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "tomate",
+      "cebolla de verdeo",
+      "ajo",
+      "aceite",
+      "comino"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0366",
+    "nombre": "Suero costeño",
+    "pais": "Colombia",
+    "region": "América del Sur",
+    "familia": "Lácteas y quesos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "leche fermentada",
+      "sal"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0367",
+    "nombre": "Guasacaca",
+    "pais": "Venezuela",
+    "region": "América del Sur",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "aguacate",
+      "pimiento",
+      "cebolla",
+      "cilantro",
+      "vinagre"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0368",
+    "nombre": "Ají de tomate de árbol",
+    "pais": "Ecuador",
+    "region": "América del Sur",
+    "familia": "Aliños y condimentos",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "tomate de árbol",
+      "ají",
+      "cebolla",
+      "cilantro",
+      "lima"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0369",
+    "nombre": "Salsa de maní ecuatoriana",
+    "pais": "Ecuador",
+    "region": "América del Sur",
+    "familia": "Trituradas y pastas",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "maní",
+      "leche",
+      "cebolla",
+      "achiote"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0370",
+    "nombre": "Bush tomato sauce",
+    "pais": "Australia",
+    "region": "Oceanía",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "bush tomato",
+      "tomate",
+      "cebolla",
+      "vinagre"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0371",
+    "nombre": "Feijoa chutney",
+    "pais": "Nueva Zelanda",
+    "region": "Oceanía",
+    "familia": "Vegetales cocidas",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "feijoa",
+      "vinagre",
+      "azúcar",
+      "jengibre"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0372",
+    "nombre": "Coulis de fraise",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Dulces",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "frutilla",
+      "azúcar",
+      "limón"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0373",
+    "nombre": "Coulis de framboise",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Dulces",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "frambuesa",
+      "azúcar",
+      "limón"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0374",
+    "nombre": "Coulis de mangue",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Dulces",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "mango",
+      "azúcar",
+      "lima"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0375",
+    "nombre": "Coulis de passion",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Dulces",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "maracuyá",
+      "azúcar"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0376",
+    "nombre": "Crème anglaise",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Dulces",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "leche",
+      "crema",
+      "yema",
+      "azúcar",
+      "vainilla"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0377",
+    "nombre": "Zabaglione",
+    "pais": "Italia",
+    "region": "Europa",
+    "familia": "Dulces",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "yema",
+      "azúcar",
+      "marsala"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0378",
+    "nombre": "Sauce caramel",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Dulces",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "azúcar",
+      "agua",
+      "crema opcional"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0379",
+    "nombre": "Salted caramel sauce",
+    "pais": "Estados Unidos",
+    "region": "América del Norte",
+    "familia": "Dulces",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "azúcar",
+      "crema",
+      "manteca",
+      "sal"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0380",
+    "nombre": "Butterscotch",
+    "pais": "Reino Unido",
+    "region": "Europa",
+    "familia": "Dulces",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "azúcar mascabo",
+      "manteca",
+      "crema"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0381",
+    "nombre": "Hot fudge sauce",
+    "pais": "Estados Unidos",
+    "region": "América del Norte",
+    "familia": "Dulces",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "chocolate",
+      "cacao",
+      "crema",
+      "azúcar"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0382",
+    "nombre": "Ganache de chocolate",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Dulces",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "chocolate",
+      "crema"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0383",
+    "nombre": "Lemon curd",
+    "pais": "Reino Unido",
+    "region": "Europa",
+    "familia": "Dulces",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "limón",
+      "azúcar",
+      "yema",
+      "manteca"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0384",
+    "nombre": "Passion fruit curd",
+    "pais": "Reino Unido",
+    "region": "Europa",
+    "familia": "Dulces",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "maracuyá",
+      "azúcar",
+      "yema",
+      "manteca"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0385",
+    "nombre": "Salsa de dulce de leche",
+    "pais": "Argentina",
+    "region": "América del Sur",
+    "familia": "Dulces",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "dulce de leche",
+      "leche o crema"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0386",
+    "nombre": "Salsa de matcha",
+    "pais": "Japón",
+    "region": "Asia oriental",
+    "familia": "Dulces",
+    "temperatura": "Ambas",
+    "ingredientes": [
+      "matcha",
+      "azúcar",
+      "leche o agua"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0387",
+    "nombre": "Chocolate gravy",
+    "pais": "Estados Unidos",
+    "region": "América del Norte",
+    "familia": "Dulces",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "cacao",
+      "azúcar",
+      "harina",
+      "leche",
+      "manteca"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0388",
+    "nombre": "Sauce Suzette",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Dulces",
+    "temperatura": "Caliente",
+    "ingredientes": [
+      "naranja",
+      "manteca",
+      "azúcar",
+      "licor de naranja"
+    ],
+    "nota": "",
+    "favorita": false
+  },
+  {
+    "id": "s0389",
+    "nombre": "Sauce Melba",
+    "pais": "Francia",
+    "region": "Europa",
+    "familia": "Dulces",
+    "temperatura": "Fría",
+    "ingredientes": [
+      "frambuesa",
+      "azúcar",
+      "limón"
+    ],
+    "nota": "",
+    "favorita": false
+  }
+]
